@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "jsx": "react-jsx",
+    "strict": true,
+    "declaration": true,
+    "rootDir": ".generated",
+    "outDir": "dist"
+  },
+  "include": [
+    ".generated/**/*.tsx",
+    ".generated/**/*.ts"
+  ]
+}

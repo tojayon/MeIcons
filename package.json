@@ -1,0 +1,35 @@
+{
+  "name": "@tojayon/meicons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared interface icons for Tojayon products",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./icons/*.svg": "./icons/*.svg"
+  },
+  "files": [
+    "dist",
+    "icons"
+  ],
+  "scripts": {
+    "build": "node scripts/generate.mjs && tsc",
+    "test": "pnpm run build && node --test"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@svgr/core": "8.1.0",
+    "@svgr/plugin-jsx": "8.1.0",
+    "@types/react": "19.2.4",
+    "react": "19.2.4",
+    "typescript": "5.9.3",
+    "react-dom": "19.2.4"
+  },
+  "packageManager": "pnpm@10.11.0"
+}
