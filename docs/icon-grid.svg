@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 100" width="720" height="100" role="img" aria-label="MeIcons">
+  <rect width="100%" height="100%" rx="6" fill="#f6f8fa"/>
+  <g fill="#25292e" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">
+  <g transform="translate(0 0)">
+    <title>check</title>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8cGF0aCBkPSJtNSAxMiA0LjUgNC41TDE5IDciLz4KPC9zdmc+Cg==" x="54" y="19" width="36" height="36"/>
+    <text x="72" y="76">check</text>
+  </g>
+  <g transform="translate(144 0)">
+    <title>pause</title>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj4KICA8cmVjdCB4PSI2IiB5PSI1IiB3aWR0aD0iNCIgaGVpZ2h0PSIxNCIgcng9IjEiLz4KICA8cmVjdCB4PSIxNCIgeT0iNSIgd2lkdGg9IjQiIGhlaWdodD0iMTQiIHJ4PSIxIi8+Cjwvc3ZnPgo=" x="54" y="19" width="36" height="36"/>
+    <text x="72" y="76">pause</text>
+  </g>
+  <g transform="translate(288 0)">
+    <title>play</title>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIj4KICA8cGF0aCBkPSJNOCA1Ljh2MTIuNGExIDEgMCAwIDAgMS41My44NWw5LjMtNi4yYTEgMSAwIDAgMCAwLTEuN2wtOS4zLTYuMkExIDEgMCAwIDAgOCA1LjhaIi8+Cjwvc3ZnPgo=" x="54" y="19" width="36" height="36"/>
+    <text x="72" y="76">play</text>
+  </g>
+  <g transform="translate(432 0)">
+    <title>plus-circle</title>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+CiAgPHBhdGggZD0iTTggMTJoOG0tNC00djgiLz4KPC9zdmc+Cg==" x="54" y="19" width="36" height="36"/>
+    <text x="72" y="76">plus-circle</text>
+  </g>
+  <g transform="translate(576 0)">
+    <title>search</title>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+CiAgPHBhdGggZD0iTTE1IDE1bDUuNSA1LjUiLz4KPC9zdmc+Cg==" x="54" y="19" width="36" height="36"/>
+    <text x="72" y="76">search</text>
+  </g>
+  </g>
+</svg>

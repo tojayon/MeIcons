@@ -2,6 +2,10 @@
 
 个人私有 SVG 图标库。React 项目可以导入组件，其他框架和原生项目可以使用 `icons/` 中的 SVG 文件。图标随产品打包，运行时支持离线使用。
 
+## 图标一览
+
+[![MeIcons 图标网格](docs/icon-grid.svg)](icons/)
+
 ## 安装
 
 开发机或 CI 需要具有 `tojayon/MeIcons` 仓库的读取权限。使用 GitHub SSH 认证后，可按标签安装。
@@ -38,4 +42,6 @@ pnpm test
 git diff --check
 ```
 
-`pnpm test` 会重新生成 `dist/` 并验证包的组件和 SVG 导出。提交时包含 `icons/` 和 `dist/` 的变更。后续版本维护说明见 [AGENTS.md](AGENTS.md)。
+`pnpm test` 会重新生成 `dist/` 和上方的图标网格，并验证包的组件和 SVG 导出。提交图标时，一并暂存 `icons/` 和 `dist/` 的变更。
+
+每次克隆后，可以运行 `git config --local core.hooksPath .githooks` 启用本地提交钩子。在 macOS 或 Linux 上，可用 `chmod +x .githooks/pre-commit` 确保钩子可执行。提交时，钩子从 Git 暂存区读取 SVG，并将更新后的 `docs/icon-grid.svg` 加入同一次提交。后续版本维护说明见 [AGENTS.md](AGENTS.md)。
